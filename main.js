@@ -8,7 +8,7 @@ let vastused = [
         ['7', ['Sfinks', 'Suur sfinks'], [''], ['Vana-Egiptus', 'Egiptus', 'Egiptuse']],
         ['8', ['Tutanhamoni surimask', 'Vaarao Tutanhamoni surimask'], [''], ['Vana-Egiptus', 'Egiptus', 'Egiptuse']],
         ['9', ['Ehnaton ja Nofretete', 'Ehnatoni ja Nofretete reljeef'], [''], ['Vana-Egiptus', 'Egiptus', 'Egiptuse']],
-        ['10', ['Giza püramiidid', 'Cheopsi, Chefreni ja Mykerinose püramiidid', 'Giza püramiidideväli'], [''], ['Vana-Egiptus', 'Egiptus', 'Egiptuse']],
+        ['10', ['Giza püramiidid', 'Cheopsi, Chefreni ja Mykerinose püramiidid', 'Hufu, Hafra ja Menkauri püramiidid', 'Giza püramiidideväli'], [''], ['Vana-Egiptus', 'Egiptus', 'Egiptuse']],
         ['11', ['Knossose loss', 'Knossos'], [''], ['Egeuse kultuur', 'Kreeta-Mükeene', 'Egeuse', 'Kreeta-Mükeene kultuur']],
         ['12', ['Lõvivärav Mükeene linnuses', 'Mükeene lõvivärav'], [''], ['Kreeta-Mükeene', 'Egeuse kultuur', 'Egeuse', 'Kreeta-Mükeene kultuur']],
         ['13', ['Odakandja'], ['Polykleitos'], ['Vana-Kreeka', 'Kreeka', 'Antiik-Kreeka']],
@@ -37,7 +37,7 @@ let vastused = [
         ['36', ['Freskod Sixtuse kabelis', 'Sixtuse kabeli freskod'], ['Michelangelo', 'Michelangelo Buonarroti'], ['Kõrgrenessanss']],
         ['37', ['fragment "Aadama loomine"', 'Aadama loomine'], ['Michelangelo', 'Michelangelo Buonarroti'], ['Kõrgrenessanss']],
         ['38', ['Madonna kantsler Roliniga'], ['Eyck', 'Jan van Eyck'], ['Vararenessanss Madalmaades', 'Madalmaade vararenessanss']],
-        ['39', ['Pimedad'], ['Brueghel', 'Pieter Brueghel vanem'], ['Madalmaad 16. sajand', '16. sajandi Madalmaad']],
+        ['39', ['Pimedad'], ['Brueghel', 'Pieter Brueghel vanem'], ['Madalmaad 16. sajand', '16. sajandi Madalmaad', 'Madalmaad 16. sajandil']],
         ['40', ['Isenheimi altar', 'Isenheimi altarimaal'], ['Grünewald', 'Matthias Grünewald'], ['Vararenessanss Saksamaal']],
         ['41', ['Neli ratsanikku'], ['Dürer', 'Albrecht Dürer'], ['Kõrgrenessanss Saksamaal']],
         ['42', ['Autoportree', 'Autoportree karusnahkses rüüs'], ['Dürer', 'Albrecht Dürer'], ['Kõrgrenessanss Saksamaal']],
@@ -71,7 +71,7 @@ function start(){
     valik = vastused[valik_nr]
 
     document.getElementById("pildi_koht").src = "KU1/" + valik[0] + ".png";
-    
+
     küsimuste_count += 1;
     praegune_küsimus = 0;
     document.getElementById("küsimus").innerText = küsimuste_count.toString() + küsimused[praegune_küsimus];
@@ -82,7 +82,7 @@ var disallow_enter = false;
 var eelmineValeVastus = "";
 function enter() {
     if (disallow_enter){return;}
-    
+
     const answer = document.getElementById("vastus").value;
     if (answer==""){return;}
     if (answer==eelmineValeVastus){return;}
@@ -113,7 +113,7 @@ function enter() {
         } else {
             document.getElementById("küsimus").innerText = '✓ Õige vastus! Alternatiivne variant: ' + alternatiivne_variant;
         }
-        
+
 
         disallow_enter = true;
         setTimeout(() => {
