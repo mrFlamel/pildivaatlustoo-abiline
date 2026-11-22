@@ -44,7 +44,7 @@ let vastused = [
         ['43', ['Peetruse ristilöömine', 'Püha Peetruse ristilöömine'], ['Caravaggio'], ['Barokk', 'Itaalia Barokk-naturalistlik suund']],
         ['44', ['Õuedaamid'], ['Velazquez', 'Diego Velazquez'], ['Barokk Hispaanias', 'Hispaania barokk']],
         ['45', ['Leukippose tütarde röövimine'], ['Rubens', 'Peter Paul Rubens'], ['Flandria barokk', 'Barokk Flandrias']],
-        ['46', ['Öine vahtkond'], ['Rembrandt', 'Rembrandt van Rijn'], ['Hollandi barokk']],
+        ['46', ['Öine vahtkond'], ['Rembrandt', 'Rembrandt van Rijn'], ['Hollandi barokk', 'Barokk Hollandis']],
         ['47', ['Kiik'], ['Fragonard', 'Jean-Honore Fragonard',], ['Rokokoo']],
         ['48', ['Horatiuse vanne'], ['David', 'Jacques-Louis David'], ['Klassitsism']],
         ['49', ['Vabadus viib rahva barrikaadidele'], ['Delacroix', 'Eugene Delacroix'], ['Romantism']],
