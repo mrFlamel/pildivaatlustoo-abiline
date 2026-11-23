@@ -63,6 +63,11 @@ var valede_count= 0;
 var valik_nr = 0;
 var valik = []
 
+function subtract_string(value, mask) {
+    return value.split('').filter(function (a, i) {
+        return a !== mask[i];
+    }).join('');
+}
 
 function start(){
     document.getElementById("vastus").value = "";
@@ -117,7 +122,7 @@ function enter() {
 
         disallow_enter = true;
         setTimeout(() => {
-            document.getElementById("vastus").value = "";
+            document.getElementById("vastus").value = subtract_string(document.getElementById("vastus").value, õige_vastus);
 
             if(praegune_küsimus < 2){
                 praegune_küsimus += 1;
