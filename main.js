@@ -122,7 +122,11 @@ function enter() {
 
         disallow_enter = true;
         setTimeout(() => {
-            document.getElementById("vastus").value = subtract_string(document.getElementById("vastus").value, õige_vastus);
+            const temp_algne_sisu = document.getElementById("vastus").value
+            document.getElementById("vastus").value = subtract_string(temp_algne_sisu, õige_vastus);
+            if (document.getElementById("vastus").value == temp_algne_sisu){
+                document.getElementById("vastus").value = "";
+            }
 
             if(praegune_küsimus < 2){
                 praegune_küsimus += 1;
