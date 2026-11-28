@@ -49,8 +49,8 @@ let vastused = [
         ['48', ['Horatiuse vanne'], ['David', 'Jacques-Louis David'], ['Klassitsism']],
         ['49', ['Vabadus viib rahva barrikaadidele'], ['Delacroix', 'Eugene Delacroix'], ['Romantism']],
         ['50', ['Viljapeade korjajad'], ['Millet', 'Jean-Francois Millet'], ['Realism']],
-        ['51', ['Isa portree'], ['Johann Köler', 'Köler'], ['Eesti rahvuslik kunst', 'Eesti rahvuskunst']],
-        ['52', ['Ema portree'], ['Johann Köler', 'Köler'], ['Eesti rahvuslik kunst', 'Eesti rahvuskunst']]
+        ['51', ['Isa portree'], ['Johann Köler', 'Köler'], ['Eesti rahvuslik kunst', 'Eesti rahvuskunst', 'Realism']],
+        ['52', ['Ema portree'], ['Johann Köler', 'Köler'], ['Eesti rahvuslik kunst', 'Eesti rahvuskunst', 'Realism']]
     ];
 
 
